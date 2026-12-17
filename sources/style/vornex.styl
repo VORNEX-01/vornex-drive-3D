@@ -1,0 +1,39 @@
+.vornex-share-button
+    display inline-flex
+    align-items center
+    justify-content center
+    gap 0.75rem
+    margin-top 1.15rem
+    padding 0.82rem 1.15rem
+    border 1px solid rgba(177, 154, 255, 0.42)
+    border-radius 999px
+    background linear-gradient(115deg, rgba(124, 58, 237, 0.24), rgba(34, 211, 238, 0.12))
+    color #ffffff
+    font-family 'Pally-Bold', sans-serif
+    font-size 0.92rem
+    letter-spacing 0.02em
+    cursor pointer
+    transition transform 0.22s ease, border-color 0.22s ease, background 0.22s ease
+
+    &:hover
+        transform translateY(-2px)
+        border-color rgba(103, 232, 249, 0.72)
+        background linear-gradient(115deg, rgba(124, 58, 237, 0.34), rgba(34, 211, 238, 0.2))
+
+    &:focus-visible
+        outline 2px solid #67e8f9
+        outline-offset 3px
+
+.js-share-status
+    min-height 1.2em
+    margin-top 0.55rem
+    color rgba(255, 255, 255, 0.62)
+
+.whispers-content .js-input-group
+    opacity 0.38
+    pointer-events none
+    filter grayscale(1)
+
+@media (prefers-reduced-motion: reduce)
+    .vornex-share-button
+        transition none

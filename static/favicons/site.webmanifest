@@ -1,0 +1,21 @@
+{
+  "name": "VORNEX - Digital Playground",
+  "short_name": "VORNEX",
+  "icons": [
+    {
+      "src": "/favicons/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicons/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "theme_color": "#090a12",
+  "background_color": "#090a12",
+  "display": "standalone"
+}

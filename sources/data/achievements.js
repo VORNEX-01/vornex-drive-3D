@@ -1,0 +1,41 @@
+import labData from './lab.js'
+import projectsData from './projects.js'
+
+export default
+[
+    [ 'landingLeave', 'First Ignition', 'Leave the launch platform and enter the world.', 1 ],
+    [ 'areas', 'World Explorer', 'Discover every area in the VORNEX world.', 13, true ],
+    [ 'projects', 'Project Scout', 'Explore every project in the gallery.', projectsData.length, true ],
+    [ 'lab', 'Test Pilot', 'Visit every experiment in the lab.', labData.length, true ],
+    [ 'cookie', 'First Byte', 'Collect your first V-token.', 1 ],
+    [ 'cookie', 'Token Collector', 'Collect 10 V-tokens.', 10 ],
+    [ 'cookie', 'VORNEX Vault', 'Collect 100 V-tokens.', 100 ],
+    [ 'cookie', 'The Long Run', 'Collect 1,000 V-tokens.', 1000 ],
+    [ 'sea', 'Under the Surface', 'Explore below the waterline.', 1 ],
+    [ 'upsideDown', 'Turtle Mode', 'Get the vehicle upside down.', 1 ],
+    [ 'frontFlip', 'Forward Momentum', 'Complete a front flip and land on all four wheels.', 1 ],
+    [ 'backFlip', 'Flip of Faith', 'Complete a back flip and land on all four wheels.', 1 ],
+    [ 'suspensions', 'Lowrider', 'Use the vehicle suspension system.', 4 ],
+    [ 'honk', 'Signal Boost', 'Use the horn 10 times.', 10 ],
+    [ 'explosiveCrates', 'Controlled Chaos', 'Trigger every explosive crate.', 20, true ],
+    [ 'goHigh', 'Above the Fold', 'Reach 15 metres above the ground.', 15 ],
+    [ 'strike', 'Perfect Launch', 'Land a clean strike.', 1 ],
+    [ 'toiletDown', 'Unexpected Physics', 'Knock down the restroom structure.', 1 ],
+    [ 'circuitFinish', 'First Lap', 'Complete a time trial.', 1 ],
+    [ 'circuitFinishFast', 'Fast Lane', 'Complete a time trial in under 30 seconds.', 1 ],
+    [ 'fullDay', 'Night Shift', 'Stay through a complete day cycle.', 1 ],
+    [ 'distanceDriven', 'First Kilometre', 'Drive a total distance of 1 kilometre.', 1 ],
+    [ 'distanceDriven', 'Long Haul', 'Drive a total distance of 100 kilometres.', 100 ],
+    [ 'sacrifice', 'Reset Protocol', 'Activate the hidden altar.', 1 ],
+    [ 'cataclysm', 'World Event', 'Witness a world-changing event.', 1 ],
+    [ 'weatherSnow', 'Cold Front', 'Experience snowy weather.', 1 ],
+    [ 'weatherRain', 'Rain Check', 'Experience rainy weather.', 1 ],
+    [ 'lightning', 'High Voltage', 'Survive a lightning strike.', 1 ],
+    [ 'waterfall', 'Hidden Current', 'Find the hidden waterfall.', 1 ],
+    [ 'fan', 'Audience', 'Call a fan into the world.', 1 ],
+    [ 'reset', 'Restore State', 'Reset the world and start fresh.', 1 ],
+    [ 'statueDown', 'Gravity Wins', 'Topple the statue.', 1 ],
+    [ 'konami', 'Classic Input', 'Find the hidden key sequence.', 1 ],
+    [ 'debug', 'Developer Mode', 'Access the developer interface.', 1 ],
+    [ 'hacker', 'Root Access', 'Some secrets are better left hidden.', 1 ]
+]

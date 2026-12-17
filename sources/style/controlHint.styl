@@ -1,0 +1,96 @@
+.vornex-control-hint
+    position: fixed
+    z-index: 9999
+    left: clamp(18px, 4vw, 56px)
+    bottom: clamp(20px, 5vh, 52px)
+    display: flex
+    align-items: center
+    gap: 12px
+    padding: 11px 15px
+    border: 1px solid rgba(198, 180, 255, .18)
+    border-radius: 12px
+    background: rgba(13, 11, 23, .42)
+    color: rgba(242, 238, 255, .76)
+    backdrop-filter: blur(12px)
+    -webkit-backdrop-filter: blur(12px)
+    opacity: 0
+    transform: translate3d(0, 10px, 0)
+    pointer-events: none
+    transition: opacity .45s ease, transform .45s ease
+    &.is-visible
+        opacity: .78
+        transform: translate3d(0, 0, 0)
+    .vornex-hint-icon
+        display: grid
+        place-items: center
+        width: 42px
+        height: 34px
+        flex: 0 0 auto
+    .vornex-hint-arrows
+        grid-template-columns: repeat(3, 12px)
+        grid-template-rows: repeat(2, 14px)
+        gap: 1px
+        i
+            display: grid
+            place-items: center
+            font-style: normal
+            font-size: 15px
+            line-height: 1
+            color: #c4b5fd
+            &:first-child
+                grid-column: 2
+                animation: vornex-arrow-up 1.25s ease-in-out infinite
+            &:nth-child(2)
+                grid-column: 1
+                grid-row: 2
+            &:nth-child(3)
+                grid-column: 2
+                grid-row: 2
+            &:nth-child(4)
+                grid-column: 3
+                grid-row: 2
+    .vornex-hint-hand
+        font-size: 28px
+        color: #c4b5fd
+        animation: vornex-drag 1.5s ease-in-out infinite
+    .vornex-hint-copy
+        display: flex
+        flex-direction: column
+        gap: 3px
+        strong
+            font-size: 10px
+            letter-spacing: .16em
+            font-weight: 600
+        small
+            font-size: 10px
+            letter-spacing: .04em
+            color: rgba(235, 230, 250, .55)
+    &.is-touch
+        left: 50%
+        bottom: 24px
+        transform: translate3d(-50%, 10px, 0)
+        &.is-visible
+            transform: translate3d(-50%, 0, 0)
+
+@keyframes vornex-arrow-up
+    0%, 100%
+        transform: translateY(0)
+        opacity: .55
+    50%
+        transform: translateY(-3px)
+        opacity: 1
+
+@keyframes vornex-drag
+    0%, 100%
+        transform: translateX(-3px)
+    50%
+        transform: translateX(3px)
+
+@media (max-width: 720px)
+    .vornex-control-hint
+        left: 50%
+        bottom: 24px
+        &.is-visible
+            transform: translate3d(-50%, 0, 0)
+        &:not(.is-visible)
+            transform: translate3d(-50%, 10px, 0)
